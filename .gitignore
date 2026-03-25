@@ -1,0 +1,22 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+.Python
+venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# Demucs separated output
+separated/
+
+# Temp YouTube downloads
+tmp_yt/
+
+# Extracted MIDI files
+midi/
+
+# Model caches
+.cache/

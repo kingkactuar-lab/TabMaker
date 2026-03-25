@@ -1,0 +1,22 @@
+# Audio analysis + pitch detection (pyin built-in — no TensorFlow needed)
+librosa>=0.10.0
+soundfile>=0.12.0
+numpy>=1.24.0
+
+# Audio playback (metronome, tab player)
+sounddevice>=0.4.6
+
+# Source separation (optional — install separately when needed for noisy recordings)
+# pip install demucs
+# Uses: python main.py song.wav --separate
+
+# YouTube audio extraction (requires ffmpeg installed separately)
+yt-dlp>=2024.1.0
+
+# LLM difficulty coaching
+google-generativeai>=0.5.0
+
+python-dotenv>=1.0.0
+
+# Optional — polyphonic transcription (requires Python <=3.12, not 3.14)
+# basic-pitch>=0.3.0
